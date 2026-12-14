@@ -1,0 +1,51 @@
+Shape: (545, 13)
+Missing values: 0
+Duplicates: 0
+
+Train: (436, 13), Test: (109, 13)
+
+=== Simple Linear Regression (area -> price) ===
+Intercept: 2,512,254.26
+Coefficient (area): 425.73  (price change per extra sq ft)
+
+=== Evaluation on TEST set ===
+Simple (area)                MAE=   1,474,748  MSE=3,675,286,604,768  RMSE=   1,917,104  R2=0.2729
+Multiple (all features)      MAE=     970,043  MSE=1,754,318,687,331  RMSE=   1,324,507  R2=0.6529
+
+=== Evaluation on TRAIN set (check for overfitting) ===
+Simple (area)                MAE=   1,092,586  MSE=2,204,738,681,379  RMSE=   1,484,836  R2=0.2850
+Multiple (all features)      MAE=     719,243  MSE= 968,358,188,441  RMSE=     984,052  R2=0.6859
+
+=== Multiple Regression Coefficients ===
+Intercept: 260,032.36
+                        feature  coefficient
+                      bathrooms 1,094,444.79
+                airconditioning   791,426.74
+                hotwaterheating   684,649.89
+                       prefarea   629,890.57
+                        stories   407,476.59
+                       basement   390,251.18
+                       mainroad   367,919.95
+                      guestroom   231,610.04
+                        parking   224,841.91
+                       bedrooms    76,778.70
+                           area       235.97
+furnishingstatus_semi-furnished  -126,881.82
+   furnishingstatus_unfurnished  -413,645.06
+
+=== Variance Inflation Factors ===
+furnishingstatus_unfurnished       1.67
+furnishingstatus_semi-furnished    1.58
+stories                            1.48
+bedrooms                           1.37
+area                               1.33
+basement                           1.32
+bathrooms                          1.29
+guestroom                          1.21
+parking                            1.21
+airconditioning                    1.21
+mainroad                           1.17
+prefarea                           1.15
+hotwaterheating                    1.04
+
+Plots saved to images/
